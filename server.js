@@ -4,15 +4,17 @@ const express = require("express");
 const cors = require("cors");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT||3000;
 
 app.use(cors());
 app.use(express.json());
 
 console.log("SERVER.JS LOADED");
 
+app.use(express.static(__dirname));
+
 app.get("/", (req, res) => {
-  res.send("Travel Weather Backend is running!");
+  res.sendFile(__dirname + "/project.html");
 });
 
 app.get("/test", (req, res) => {
