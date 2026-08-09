@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TurTravell</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">🌍 TurTravell</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#destinations">Tour Package</a>
+      <a href="#destinations">Destinations</a>
+    </nav>
+
+    <button class="contact-btn" onclick="openContact()">
+      CONTACT US
+      </button>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <h1>
+      Learn New Things by Traveling<br>
+      New World
+    </h1>
+
+    <button class="hero-btn" onclick="openContact()">
+      CONTACT US
+      </button>
+      <button class="trip-btn" onclick="openTripPlanner()">
+        ✨ Plan My Trip
+        </button>
+            
+
+    <p>
+      Discover beautiful destinations and explore
+      the world with TurTravell.
+    </p>
+
+  </section>
+
+
+  <!-- DESTINATIONS -->
+  <section class="destinations" id="destinations">
+    <h2>Explore Popular Destinations</h2>
+    
+    <div class="destination-grid">
+      <div class="destination-card" onclick="showPlaces('india')">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=700&q=80">
+        <h3>India</h3>
+        <p>Explore India</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('dubai')">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80">
+        <h3>Dubai</h3>
+        <p>Explore Dubai</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('paris')">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=80">
+        <h3>Paris</h3>
+        <p>Explore Paris</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('newyork')">
+        <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=700&q=80">
+        <h3>New York</h3>
+        <p>Explore New York</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('japan')">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=80">
+        <h3>Japan</h3>
+        <p>Explore Japan</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('egypt')">
+        <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=700&q=80">
+        <h3>Egypt</h3>
+        <p>Explore Egypt</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('switzerland')">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=80">
+        <h3>Switzerland</h3>
+        <p>Explore Switzerland</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('maldives')">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80">
+        <h3>Maldives</h3>
+        <p>Explore Maldives</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('thailand')">
+        <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=700&q=80">
+        <h3>Thailand</h3>
+        <p>Explore Thailand</p>
+      </div>
+
+      <div class="destination-card" onclick="showPlaces('italy')">
+        <img src="https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=700&q=80">
+        <h3>Italy</h3>
+        <p>Explore Italy</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FAMOUS PLACES -->
+  <section id="placesSection" class="places-section">
+
+    <button class="back-btn" onclick="backToDestinations()">
+      ← Back to Destinations
+    </button>
+
+    <h2 id="placesTitle"></h2>
+
+    <div id="placesContainer" class="places-grid"></div>
+
+  </section>
+
+
+  <!-- DETAILS -->
+  <section id="detailsSection" class="details-section">
+
+    <button class="back-btn" onclick="backToPlaces()">
+      ← Back to Famous Places
+    </button>
+
+    <div id="detailsContainer"></div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>🌍 TurTravell</h3>
+    <p>Explore the world, discover new places.</p>
+  </footer>
+
+
+  <script src="tour.js"></script>
+
+
+  <div id="contactModal" class="contact-modal">
+  
+    <div class="contact-box">
+  
+      <button class="close-contact" onclick="closeContact()">
+        ×
+      </button>
+  
+      <div class="contact-left">
+        <span class="contact-icon">🌍</span>
+  
+        <h2>Plan Your Next Journey</h2>
+  
+        <p>
+          Tell us where you want to go and we'll help
+          you plan an unforgettable trip.
+        </p>
+  
+        <div class="contact-info">
+          <p>📧 turtravell@example.com</p>
+          <p>📞 +91 98765 43210</p>
+          <p>📍 India</p>
+        </div>
+      </div>
+  
+      <div class="contact-form">
+  
+        <h2>Contact Us</h2>
+  
+        <input type="text" placeholder="Your Name" id="contactName">
+  
+        <input type="email" placeholder="Email Address" id="contactEmail">
+  
+        <input type="tel" placeholder="Phone Number" id="contactPhone">
+  
+        <select id="contactDestination">
+          <option value="">Select Destination</option>
+          <option>India</option>
+          <option>Dubai</option>
+          <option>Paris</option>
+          <option>New York</option>
+          <option>Japan</option>
+          <option>Egypt</option>
+          <option>Switzerland</option>
+          <option>Maldives</option>
+          <option>Thailand</option>
+          <option>Italy</option>
+        </select>
+  
+        <input type="date" id="travelDate">
+  
+        <select id="travelers">
+          <option value="">Number of Travelers</option>
+          <option>1 Traveler</option>
+          <option>2 Travelers</option>
+          <option>3 Travelers</option>
+          <option>4 Travelers</option>
+          <option>5+ Travelers</option>
+        </select>
+  
+        <textarea id="contactMessage" placeholder="Tell us about your trip..."></textarea>
+  
+        <button class="send-contact" onclick="sendContact()">
+          Send Inquiry →
+        </button>
+  
+      </div>
+  
+    </div>
+  
+    </div>
+
+    <!-- SMART TRIP PLANNER -->
+    
+    <div id="tripModal" class="trip-modal">
+    
+      <div class="trip-box">
+    
+        <button class="trip-close" onclick="closeTripPlanner()">×</button>
+    
+        <div class="trip-header">
+          <span>✈️</span>
+          <h2>Smart Trip Planner</h2>
+          <p>Create your perfect travel plan in seconds.</p>
+        </div>
+    
+        <div class="trip-form">
+    
+          <label>🌍 Choose Destination</label>
+    
+          <select id="tripDestination">
+            <option value="">Select Destination</option>
+            <option value="India">India</option>
+            <option value="Dubai">Dubai</option>
+            <option value="Paris">Paris</option>
+            <option value="New York">New York</option>
+            <option value="Japan">Japan</option>
+            <option value="Egypt">Egypt</option>
+            <option value="Switzerland">Switzerland</option>
+            <option value="Maldives">Maldives</option>
+            <option value="Thailand">Thailand</option>
+            <option value="Italy">Italy</option>
+          </select>
+    
+          <label>📅 Number of Days</label>
+    
+          <select id="tripDays">
+            <option value="">Select Days</option>
+            <option value="3">3 Days</option>
+            <option value="5">5 Days</option>
+            <option value="7">7 Days</option>
+            <option value="10">10 Days</option>
+          </select>
+    
+          <label>💰 Your Budget</label>
+    
+          <select id="tripBudget">
+            <option value="">Select Budget</option>
+            <option value="10000">₹10,000</option>
+            <option value="25000">₹25,000</option>
+            <option value="50000">₹50,000</option>
+            <option value="100000">₹1,00,000+</option>
+          </select>
+    
+          <label>👥 Travelers</label>
+    
+          <select id="tripTravelers">
+            <option value="">Select Travelers</option>
+            <option value="1">1 Traveler</option>
+            <option value="2">2 Travelers</option>
+            <option value="3">3 Travelers</option>
+            <option value="4">4 Travelers</option>
+            <option value="5">5+ Travelers</option>
+          </select>
+    
+          <label>🎯 Travel Style</label>
+    
+          <select id="tripType">
+            <option value="">Select Travel Style</option>
+            <option value="Adventure">🏔️ Adventure</option>
+            <option value="Family">👨‍👩‍👧 Family</option>
+            <option value="Luxury">💎 Luxury</option>
+            <option value="Relaxation">🌴 Relaxation</option>
+            <option value="Culture">🏛️ Culture & History</option>
+          </select>
+    
+          <button class="generate-trip-btn" onclick="generateTrip()">
+            ✨ Generate My Trip
+          </button>
+    
+        </div>
+    
+      </div>
+    
+    </div>
+    
+    
+    <!-- GENERATED TRIP -->
+    
+    <div id="tripResult" class="trip-result">
+    
+      <button class="back-trip-btn" onclick="closeTripResult()">
+        ← Back
+      </button>
+    
+      <div id="tripResultContent"></div>
+    
+    </div>
+
+</body>
+
+</html>
